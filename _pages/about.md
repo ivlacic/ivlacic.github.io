@@ -38,7 +38,7 @@ redirect_from:
   </li>    
   <li class="news-item">
     <span class="news-date">Aug 2026</span>
-    Co-organizing the workshop <a href="https://www.upf.edu/web/glif/semantics-and-w-f-workshop"><em>Semantics and Word Formation</em></a> in Barcelona. The <a  href="https://www.upf.edu/web/glif/semantics-and-w-f-workshop-cfp">call for papers</a> is now open!
+    Co-organizing the workshop <a href="https://www.upf.edu/web/glif/semantics-and-w-f-workshop"><em>Semantics and Word Formation</em></a> in Barcelona. The <a  href="https://www.upf.edu/web/glif/semantics-and-w-f-workshop-cfp">call for papers</a> is open until Dec 20!
   </li>
   <li class="news-item">
     <span class="news-date">Jun 2026</span>
